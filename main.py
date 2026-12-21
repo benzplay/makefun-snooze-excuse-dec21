@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""The funniest one-sentence excuse a sleepy person gives their alarm while asking for five more minutes."""
+"""Hitting snooze: five more minutes, explained to the alarm like a boss."""
 import os
 
-ENTRY = 'Alarm, I respect your hustle, but my dreams just promoted me to manager and I cannot walk out mid-shift, so give me five more minutes to resign properly.'
+ENTRY = (
+    "Alarm, I respect your hustle, but my dreams just promoted me to manager and I cannot "
+    "walk out mid-shift, so give me five more minutes to resign properly."
+)
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 200
 
